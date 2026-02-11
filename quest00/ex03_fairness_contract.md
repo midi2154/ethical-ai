@@ -23,5 +23,5 @@ I know I'm using AI fairly when:
     I could solve a similar problem independently.
 
     I feel more confident in my own understanding.
-
-Sign and date your contract.
+        
+        Idi Mohammed Mohammed February 11 2026
