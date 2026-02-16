@@ -46,6 +46,14 @@ I tested the word "hello" and the function returned False.
 
 I tested the sentence "A man a plan a canal Panama" and it returned False because spaces and capital letters are not handled yet inthis code.
 
+# use AI to learn
+
+The time complexity of this solution is O(n).
+
+Edge cases to consider include empty strings, single characters, and strings with spaces or punctuation.
+
+A better approach is the two-pointer method, which uses O(1) extra space and can stop early if there’s a mismatch.
+
 
 What I Learned After Using AI
 
