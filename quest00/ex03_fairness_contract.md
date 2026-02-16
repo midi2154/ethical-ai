@@ -2,26 +2,15 @@
 
 I will use AI when:
 
-    I have tried solving a problem myself.
-
-    I need to understand why something works.
-
-    I want to explore alternative approaches.
+   I will use when I have attempted the problem by myself first, want other or efficient ways to fix a problem and also when I want to understand how something works
 
 I will NOT use AI when:
 
-    I haven't tried the problem on my own.
-
-    I am completing an exam or assessment.
-
-    I am still learning fundamental concepts.
+    I am still learning fundamental concept, or havn't tried a problem i have encountered by myself first and neither will i attempt to or use it during an assesment or examination.
 
 I know I'm using AI fairly when:
 
-    I can explain my code without AI's help.
+    I can explain my code without AI's help and be able to solve problems i encounter independently if it is similar to what i have done before.
 
-    I could solve a similar problem independently.
-
-    I feel more confident in my own understanding.
         
         Idi Mohammed Mohammed February 11 2026

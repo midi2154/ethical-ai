@@ -9,7 +9,7 @@
 | Conceptual Understanding | Knowing WHY, not just HOW                 | 2/5    |Practice by building small projects from scratch|
 
 
-my lowest rated skill is debigging mindset
+my lowest rated skill is debugging mindset
 # my 3 improvement plan is as follows
 1. i will try to understand the role every part of the code plays.
 2. try new ways to do everything.

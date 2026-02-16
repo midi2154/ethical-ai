@@ -3,7 +3,7 @@
 ## Write pseudocode for a function that checks if a string is a palindrome.
 
 
-
+# Psuedocode
 Take the input string
 Convert it to lowercase so letter case does not affect the string comparisons
 Remove spaces so words can be compared fairly
@@ -12,7 +12,7 @@ Compare the cleaned string with its reversed version
 If both are the same, the string is a palindrome
 and if not, it is not a palindrome
 
-
+# code
 #The Palindrome Challenge 
 def check_palindrome(text_to_check):
 
@@ -32,8 +32,27 @@ def check_palindrome(text_to_check):
         print('not palindrome')
         return false
 
-#function call
-check_palindrome('A man a plan a canal panama')
 
+# function call
+check_palindrome('A man a plan a canal panama')
+check_palindrome('racecar')
+check_palindrome('hello')
+
+Testing
+
+I tested the word "racecar" and the function returned True.
+
+I tested the word "hello" and the function returned False.
+
+I tested the sentence "A man a plan a canal Panama" and it returned False because spaces and capital letters are not handled yet inthis code.
+
+
+What I Learned After Using AI
+
+I learned that the time complexity of this solution is O(n).
+
+I learned that empty strings and single characters should also be considered.
+
+I learned there are other approaches such as comparing characters from both ends.
 
 
