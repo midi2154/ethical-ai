@@ -63,3 +63,4 @@ def check_palindrome(s: str) -> bool:
 # Reflect on what AI added that you didn't consider initially.
 
 it made the code more efficient and arranged and showed me they are more better and optimized way to write the code
+at first i missed the edge case for puctuation and empty string and none but AI helped with that.
