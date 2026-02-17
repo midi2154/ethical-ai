@@ -1,26 +1,27 @@
-def is_palindrome_advanced(text):
-    cleaned_text = ""
+import re
 
-    # Remove spaces and punctuation, keep only letters and numbers
-    for char in text:
-        if char.isalnum():
-            cleaned_text += char.lower()
+def check_palindrome(s: str) -> bool:
+    if s is None:
+        print("not palindrome")
+        return False
 
-    left = 0
-    right = len(cleaned_text) - 1
+    cleaned = re.sub(r'[^a-z0-9]', '', s.casefold())
+    left, right = 0, len(cleaned) - 1
 
     while left < right:
-        if cleaned_text[left] != cleaned_text[right]:
-            print('is  not palindrome')
-            return False, left
+        if cleaned[left] != cleaned[right]:
+            print("not palindrome")
+            return False
         left += 1
         right -= 1
-    
-    print('is palindrome')
-    return True, None
+
+    print("is palindrome")
+    return True
 
 
 
-is_palindrome_advanced('A man a plan a canal Panama')
-is_palindrome_advanced('racecar')
-is_palindrome_advanced('hello me')
+check_palindrome("racecar")
+check_palindrome("121")
+check_palindrome("#mum#")
+check_palindrome(None)
+check_palindrome("")

@@ -12,11 +12,13 @@ Compare the cleaned string with its reversed version
 If both are the same, the string is a palindrome
 and if not, it is not a palindrome
 
-# code
+#code
 #The Palindrome Challenge 
+
+```py 
+
 def check_palindrome(text_to_check):
 
-    store original text
     original_text= text_to_check
 
     reverse string 
@@ -36,7 +38,12 @@ def check_palindrome(text_to_check):
 # function call
 check_palindrome('A man a plan a canal panama')
 check_palindrome('racecar')
-check_palindrome('hello')
+check_palindrome('hello') 
+
+
+```
+
+
 
 Testing
 
