@@ -49,6 +49,54 @@ def is_palindrome_advanced(text):
 is_palindrome_advanced('A man a plan a canal Panama')
 
 
+def is_palindrome_advanced(text):
+    # Create an empty string that will store a "cleaned" version of the text
+    # (only letters and numbers, no spaces or punctuation)
+    cleaned_text = ""
+
+    # Go through each character in the original text
+    for char in text:
+        # Check if the character is a letter or a number
+        # (this ignores spaces, commas, symbols, etc.)
+        if char.isalnum():
+            # Convert the character to lowercase and add it to cleaned_text
+            # This makes the check case-insensitive (A == a)
+            cleaned_text += char.lower()
+
+    # Set two pointers:
+    # 'left' starts at the beginning of the cleaned text
+    # 'right' starts at the end of the cleaned text
+    left = 0
+    right = len(cleaned_text) - 1
+
+    # Keep checking characters from both ends moving toward the center
+    while left < right:
+        # If characters at the current positions don’t match,
+        # it’s not a palindrome
+        if cleaned_text[left] != cleaned_text[right]:
+            print('is not palindrome')
+            # Return False and the position where mismatch happened
+            return False, left
+
+        # Move the left pointer one step forward
+        left += 1
+        # Move the right pointer one step backward
+        right -= 1
+
+    # If the loop finishes without finding mismatches,
+    # the text is a palindrome
+    print('is palindrome')
+    return True, None
+
+
+# Example usage:
+# This should print "is palindrome"
+# because when cleaned, it becomes:
+# "amanaplanacanalpanama"
+is_palindrome_advanced('A man a plan a canal Panama')
+
+
+
 
 
 #Testing the phrase check_palindrome('A man a plan a cana Panama')
