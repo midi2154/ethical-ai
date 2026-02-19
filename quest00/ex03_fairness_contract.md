@@ -1,4 +1,4 @@
-# 3. The Fairness Contract
+*** The Fairness Contract ***
 
 I will use AI when:
 
@@ -13,4 +13,4 @@ I know I'm using AI fairly when:
     I can explain my code without AI's help and be able to solve problems i encounter independently if it is similar to what i have done before.
 
         
-        Idi Mohammed Mohammed February 11 2026
+Idi Mohammed Mohammed February 11 2026
